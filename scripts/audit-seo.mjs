@@ -47,7 +47,7 @@ for (const [file, html] of htmlByFile) {
   for (const match of html.matchAll(/<a\b([^>]*)href="([^"]+)"[^>]*>/gi)) {
     const attrs = match[0], href = match[2];
     if (/^https?:\/\//.test(href)) linksOk &&= /rel="[^"]*noopener[^"]*"/i.test(attrs) || !/target="_blank"/i.test(attrs);
-    else if (!href.startsWith('#') && !href.startsWith('mailto:')) {
+    else if (!href.startsWith('#') && !href.startsWith('mailto:') && !href.startsWith('tel:')) {
       const clean = href.split(/[?#]/)[0];
       if (clean) {
         const target = path.resolve(path.dirname(path.join(root, file)), clean.endsWith('/') ? `${clean}index.html` : clean);

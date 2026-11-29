@@ -262,16 +262,6 @@ if (homeStories) {
     });
 }
 
-const form = document.querySelector('[data-contact-form]');
-const formNote = document.querySelector('[data-form-note]');
-if (form && formNote) {
-  form.addEventListener('submit', (event) => {
-    event.preventDefault();
-    formNote.textContent = '문의가 입력되었습니다. 실제 운영 전 전송 기능을 연결해 주세요.';
-    formNote.classList.add('is-success');
-  });
-}
-
 document.querySelectorAll('[data-year]').forEach((element) => {
   element.textContent = new Date().getFullYear();
 });
