@@ -3,6 +3,7 @@
   "cafeId": 31425115,
   "menuId": 9,
   "seenArticleIds": [
+    4157,
     4152,
     4151,
     4150,
@@ -1600,6 +1601,31 @@
     32
   ],
   "reviews": [
+    {
+      "id": 4157,
+      "title": "남편의 겨울나기용으로 준비했어요. 퇴근하고 1일 1게임",
+      "date": "2026-12-01",
+      "body": "남편의 겨울나기용으로 준비했어요. 퇴근하고 1일 1게임하는 모습 행복해보여요ㅋㅋ\n\n노리박스 분리형 레트로 가정용 오락실게임기 TV연결 휴대용",
+      "images": [
+        {
+          "url": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDFfMTM0/MDAxNzk2MDgwNTk0MDA1.7FLoG2OLhFyUeUpKbsnFqAmfWAW7iSuau7XwTPg1YMAg.WCUCZZPe0wX_O3jTp9eDdWI4vCXNhjVL5jFMi8F6FZUg.JPEG/image.jpg",
+          "width": 740,
+          "height": 704
+        },
+        {
+          "url": "https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fgi.esmplus.com%2Fkwangjin58%2Fcafe%2F%25EC%25A7%2584%25EC%25A7%259C%25ED%259B%2584%25EA%25B8%25B0%25EB%25A5%25BC%25EA%25B7%25B8%25EB%258C%2580%25EB%25A1%259C.jpg%22",
+          "width": null,
+          "height": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://smartstore.naver.com/kjshop2/products/2468428261",
+          "label": "노리박스 분리형 레트로 가정용 오락실게임기 TV연결 휴대용"
+        }
+      ],
+      "originalUrl": "https://cafe.naver.com/f-e/cafes/31425115/articles/4157?menuid=9"
+    },
     {
       "id": 4152,
       "title": "집에 엑스박스 있지만 애아빠가 조작이 너무 어렵다며 손",
