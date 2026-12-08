@@ -3,6 +3,7 @@
   "cafeId": 31425115,
   "menuId": 9,
   "seenArticleIds": [
+    4170,
     4169,
     4166,
     4163,
@@ -1606,6 +1607,26 @@
     32
   ],
   "reviews": [
+    {
+      "id": 4170,
+      "title": "기계가 옛날꺼인데 안맞을줄 알고 그냥 안되는샘 치고 한",
+      "date": "2026-12-08",
+      "body": "기계가 옛날꺼인데 안맞을줄 알고 그냥 안되는샘 치고 한번 시켰는데 잘 맞았습니다 좋아요 감사 합니다\n\n노리박스 전용 오락기열쇠 (준등기발송)",
+      "images": [
+        {
+          "url": "https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fgi.esmplus.com%2Fkwangjin58%2Fcafe%2F%25EC%25A7%2584%25EC%25A7%259C%25ED%259B%2584%25EA%25B8%25B0%25EB%25A5%25BC%25EA%25B7%25B8%25EB%258C%2580%25EB%25A1%259C.jpg%22",
+          "width": null,
+          "height": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://smartstore.naver.com/kjshop2/products/6931022038",
+          "label": "노리박스 전용 오락기열쇠 (준등기발송)"
+        }
+      ],
+      "originalUrl": "https://cafe.naver.com/f-e/cafes/31425115/articles/4170?menuid=9"
+    },
     {
       "id": 4169,
       "title": "집에 손님이 끊이지 않습니닼ㅋㅋㅋ 주말엔 밖을 안나가요",
