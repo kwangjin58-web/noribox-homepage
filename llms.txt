@@ -17,6 +17,7 @@
 
 ## 이야기(블로그)
 
+- [오락기 조작부에 손목 받침이 필요한가요?](https://noribox.org/story/home-arcade-wrist-rest): 오락기 손목 받침은 필수가 아닙니다. 조작 높이와 손의 움직임을 먼저 확인하고 필요할 때만 받침을 비교하세요.
 - [오락기 설치 상태를 사진으로 어떻게 기록하나요?](https://noribox.org/story/photograph-home-arcade-installation): 오락기 설치 상태는 본체와 주변이 보이는 전경, 연결부와 상태가 보이는 근접 사진으로 나누어 기록하세요.
 - [오락기 주변 습기는 어떻게 확인해야 하나요?](https://noribox.org/story/check-home-arcade-moisture): 오락기 주변 습기는 창틀·벽·바닥의 물기와 습도계의 상대습도 변화를 함께 살펴 확인하세요.
 - [오락기 화면 보호필름은 필요한가요?](https://noribox.org/story/home-arcade-screen-protector): 오락기 화면 보호필름은 필수가 아닙니다. 화면 앞판의 재질과 제품 안내를 확인하고, 관리가 필요한 상황에 맞춰 선택하세요.
@@ -46,7 +47,6 @@
 - [레트로 게임기와 최신 PC형 오락기의 차이](https://noribox.org/story/retro-vs-pc-arcade): 레트로 게임기와 PC형 오락기는 원하는 게임의 시대와 사용 목적부터 비교하면 좋습니다.
 - [가정용 오락기의 설치 공간은 어떻게 재면 되나요?](https://noribox.org/story/measure-home-arcade-space): 가정용 오락기를 설치할 자리와 반입 경로, 전원·화면 연결 여유를 같은 순서로 측정하는 방법을 정리합니다.
 - [매장이나 사무실에 놓을 오락기는 어떻게 고르나요?](https://noribox.org/story/office-arcade-selection): 매장과 사무실용 오락기는 설치 공간, 이용하는 사람, 조작·소음 환경, 배송과 문의 방법을 함께 확인해 고르는 것이 좋습니다.
-- [오락실 게임기를 부모님 선물로 고를 때 무엇을 확인해야 하나요?](https://noribox.org/story/parent-gift-home-arcade): 부모님 선물용 가정용 오락기는 가격보다 설치 공간, 조작과 화면 환경, 즐길 게임, 배송·문의 방법을 먼저 확인하는 것이 좋습니다.
 
 ## 구매후기
 
