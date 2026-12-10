@@ -17,6 +17,7 @@
 
 ## 이야기(블로그)
 
+- [가정용 오락기의 게임 즐겨찾기는 어떻게 정리하나요?](https://noribox.org/story/home-arcade-game-favorites): 자주 하는 게임 몇 개부터 즐겨찾기에 넣고, 해당 게임팩의 저장 절차를 거친 뒤 목록에서 다시 확인하세요.
 - [계절이 바뀔 때 오락기 주변에서 무엇을 점검해야 하나요?](https://noribox.org/story/home-arcade-seasonal-check): 계절이 바뀌면 오락기 근처의 물기, 냉난방기와 커튼의 위치, 바닥의 전선과 통로를 차례로 확인하세요.
 - [버블보블: 둘이 함께해서 더 즐거웠던 오락실 게임](https://noribox.org/story/bubble-bobble-two-player-arcade): 보글보글 방울을 쏘며 친구와 함께하던 버블보블. 1986년 오락실에 등장한 협력 게임의 재미를 다시 살펴봅니다.
 - [반려동물이 있는 집에서 오락기를 어떻게 배치하나요?](https://noribox.org/story/home-arcade-pet-placement): 반려동물의 이동 경로와 오락기 앞 조작 공간을 나누고, 전선에 접근할 수 있는 구간을 확인하세요.
@@ -46,7 +47,6 @@
 - [오락기 구매 전에 문의할 질문은 무엇인가요?](https://noribox.org/story/questions-before-buying-home-arcade): 오락기 구매 전에는 제품명과 구성, 원하는 게임, 설치 공간, 배송 경로, 구매 후 문의 방법을 구체적으로 확인하세요.
 - [분리형 오락기는 보관과 이동을 어떻게 고려해야 하나요?](https://noribox.org/story/detachable-arcade-storage-moving): 분리형 오락기는 본체와 조작부의 실제 크기, 보관할 선반, 케이블 정리와 실내 이동 경로를 함께 확인해야 합니다.
 - [TV 연결형 오락기는 어떤 환경에서 고르면 되나요?](https://noribox.org/story/tv-connected-arcade-environment): TV 연결형 오락기는 화면 입력, 조작부 자리, 케이블 동선과 보관 공간을 함께 확인해 고르는 것이 좋습니다.
-- [가정용 오락기를 가족과 함께 쓰려면 무엇을 확인해야 하나요?](https://noribox.org/story/family-home-arcade-checklist): 가족이 함께 쓸 가정용 오락기는 이용할 사람, 조작 위치, 소리와 이용 시간, 설치 공간을 먼저 맞춰야 합니다.
 
 ## 구매후기
 
