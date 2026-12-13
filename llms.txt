@@ -17,6 +17,7 @@
 
 ## 이야기(블로그)
 
+- [가정용 오락기의 기본 조작키 안내표는 어떻게 만드나요?](https://noribox.org/story/home-arcade-controls-cheat-sheet): 게임별로 버튼 위치와 실제 동작을 짝지어 적고, 게임 목록에서 쓰는 조작과 플레이 중 쓰는 조작을 나눠 표시하세요.
 - [가정용 오락기의 게임 즐겨찾기는 어떻게 정리하나요?](https://noribox.org/story/home-arcade-game-favorites): 자주 하는 게임 몇 개부터 즐겨찾기에 넣고, 해당 게임팩의 저장 절차를 거친 뒤 목록에서 다시 확인하세요.
 - [계절이 바뀔 때 오락기 주변에서 무엇을 점검해야 하나요?](https://noribox.org/story/home-arcade-seasonal-check): 계절이 바뀌면 오락기 근처의 물기, 냉난방기와 커튼의 위치, 바닥의 전선과 통로를 차례로 확인하세요.
 - [버블보블: 둘이 함께해서 더 즐거웠던 오락실 게임](https://noribox.org/story/bubble-bobble-two-player-arcade): 보글보글 방울을 쏘며 친구와 함께하던 버블보블. 1986년 오락실에 등장한 협력 게임의 재미를 다시 살펴봅니다.
@@ -46,7 +47,6 @@
 - [가정용 오락기 배송 전에 준비할 것은 무엇인가요?](https://noribox.org/story/prepare-before-home-arcade-delivery): 가정용 오락기 배송 전에는 배송 범위, 현관부터 설치 자리까지의 통로, 전원·화면 환경과 수령 확인 순서를 준비하세요.
 - [오락기 구매 전에 문의할 질문은 무엇인가요?](https://noribox.org/story/questions-before-buying-home-arcade): 오락기 구매 전에는 제품명과 구성, 원하는 게임, 설치 공간, 배송 경로, 구매 후 문의 방법을 구체적으로 확인하세요.
 - [분리형 오락기는 보관과 이동을 어떻게 고려해야 하나요?](https://noribox.org/story/detachable-arcade-storage-moving): 분리형 오락기는 본체와 조작부의 실제 크기, 보관할 선반, 케이블 정리와 실내 이동 경로를 함께 확인해야 합니다.
-- [TV 연결형 오락기는 어떤 환경에서 고르면 되나요?](https://noribox.org/story/tv-connected-arcade-environment): TV 연결형 오락기는 화면 입력, 조작부 자리, 케이블 동선과 보관 공간을 함께 확인해 고르는 것이 좋습니다.
 
 ## 구매후기
 
