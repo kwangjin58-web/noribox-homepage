@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
+  "functions": { "api/story-views.js": { "includeFiles": "story/posts.json" } },
   "redirects": [
     {
       "source": "/o64ek3sp",
