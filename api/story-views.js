@@ -39,31 +39,28 @@ async function increment(slug) {
   throw new Error('Concurrent updates prevented recording the view');
 }
 
-export default async function handler(request) {
-  const url = new URL(request.url);
-  const slug = url.searchParams.get('slug');
+export default async function handler(request, response) {
+  const origin = 'https://' + request.headers.host;
+  const slug = new URL(request.url, origin).searchParams.get('slug');
   try {
     if (request.method === 'GET') {
       const { counts } = await readCounts();
-      return Response.json(counts, {
-        headers: { 'Cache-Control': 'public, max-age=15, s-maxage=30, stale-while-revalidate=30' },
-      });
+      response.setHeader('Cache-Control', 'public, max-age=15, s-maxage=30, stale-while-revalidate=30');
+      return response.status(200).json(counts);
     }
+    response.setHeader('Cache-Control', 'no-store');
     if (request.method !== 'POST') {
-      return new Response(null, { status: 405, headers: { Allow: 'GET, POST' } });
+      response.setHeader('Allow', 'GET, POST');
+      return response.status(405).end();
     }
-    if (request.headers.get('origin') !== url.origin ||
-        request.headers.get('sec-fetch-site') !== 'same-origin') {
-      return new Response(null, { status: 403 });
+    if (request.headers.origin !== origin || request.headers['sec-fetch-site'] !== 'same-origin') {
+      return response.status(403).end();
     }
-    if (!slugs.has(slug)) return new Response(null, { status: 404 });
-    const count = await increment(slug);
-    return Response.json({ count }, { headers: { 'Cache-Control': 'no-store' } });
+    if (!slugs.has(slug)) return response.status(404).end();
+    return response.status(200).json({ count: await increment(slug) });
   } catch (error) {
     console.error('Story view storage failed:', error.name);
-    return Response.json({ error: 'View counts unavailable' }, {
-      status: 503,
-      headers: { 'Cache-Control': 'no-store' },
-    });
+    response.setHeader('Cache-Control', 'no-store');
+    return response.status(503).json({ error: 'View counts unavailable' });
   }
 }
