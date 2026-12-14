@@ -6,3 +6,4 @@ assets/raw*.mp4
 
 .vercel
 .env*
+node_modules/
