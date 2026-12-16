@@ -66,6 +66,28 @@
 }
 .rd-scrub__btn--ghost { background: transparent; color: var(--scrub-ink); box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.6); }
 
+#home .rd-scrub__btn {
+  justify-content: center;
+  width: 158px;
+  max-width: 100%;
+  padding: 0 12px;
+  margin-right: 0;
+  font-size: 18px;
+  line-height: 1.15;
+  transition: background-color 180ms ease;
+}
+@media (hover: hover) {
+  #home .rd-scrub__btn:hover { background-color: #00675f; }
+}
+#home .rd-scrub__btn:focus-visible {
+  background-color: #00675f;
+  outline: 3px solid #fff;
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  #home .rd-scrub__btn { transition: none; }
+}
+
 /* 스크롤 유도 · 진행 바 */
 .rd-scrub__cue {
   position: absolute; right: var(--scrub-pad); bottom: 28px; display: flex; align-items: center; gap: 10px;
