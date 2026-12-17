@@ -17,6 +17,7 @@
 
 ## 이야기(블로그)
 
+- [오락기 화면에 검은 여백이 보이면 무엇을 확인하나요?](https://noribox.org/story/home-arcade-screen-black-bars): 메뉴와 다른 게임에도 같은 여백이 생기는지 비교하고, 게임 비율과 화면 크기 설정을 차례로 확인하세요.
 - [오락기에서 여러 가족의 게임 기록은 어떻게 구분하나요?](https://noribox.org/story/home-arcade-family-game-records): 가족마다 다른 별명을 쓰고 게임 이름과 점수를 함께 적으세요. 개인별 저장 기능이 보이지 않으면 공용 기록표를 사용하세요.
 - [가정용 오락기의 기본 조작키 안내표는 어떻게 만드나요?](https://noribox.org/story/home-arcade-controls-cheat-sheet): 게임별로 버튼 위치와 실제 동작을 짝지어 적고, 게임 목록에서 쓰는 조작과 플레이 중 쓰는 조작을 나눠 표시하세요.
 - [가정용 오락기의 게임 즐겨찾기는 어떻게 정리하나요?](https://noribox.org/story/home-arcade-game-favorites): 자주 하는 게임 몇 개부터 즐겨찾기에 넣고, 해당 게임팩의 저장 절차를 거친 뒤 목록에서 다시 확인하세요.
@@ -46,7 +47,6 @@
 - [가정용 오락기 전원 연결은 무엇을 확인해야 하나요?](https://noribox.org/story/home-arcade-power-connection-checks): 가정용 오락기는 제품에 맞는 전원선인지 확인하고 콘센트와 멀티탭 상태, 케이블 동선, 첫 작동 반응을 차례로 살펴야 합니다.
 - [오락기 조작부 형태는 어떻게 비교해야 하나요?](https://noribox.org/story/compare-home-arcade-control-layouts): 오락기 조작부는 일체형·분리형 구조, 이용 인원, 놓는 높이와 면적, 조이스틱·버튼 배치를 실제 사용 장면에 맞춰 비교하세요.
 - [가정용 오락기 배송 전에 준비할 것은 무엇인가요?](https://noribox.org/story/prepare-before-home-arcade-delivery): 가정용 오락기 배송 전에는 배송 범위, 현관부터 설치 자리까지의 통로, 전원·화면 환경과 수령 확인 순서를 준비하세요.
-- [오락기 구매 전에 문의할 질문은 무엇인가요?](https://noribox.org/story/questions-before-buying-home-arcade): 오락기 구매 전에는 제품명과 구성, 원하는 게임, 설치 공간, 배송 경로, 구매 후 문의 방법을 구체적으로 확인하세요.
 
 ## 구매후기
 
