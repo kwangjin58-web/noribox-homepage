@@ -67,8 +67,6 @@
     var categoryButtons = Array.prototype.slice.call(document.querySelectorAll('.story-category'));
     var pagination = document.getElementById('pagination');
     var allPosts = [];
-    var viewCounts;
-    var viewFormat = new Intl.NumberFormat("ko-KR");
     var activeCategory = '전체';
     var currentPage = 1;
     var pageSize = 12;
@@ -120,10 +118,6 @@
         var time=el('time',null,fmtDate(p.date)); time.setAttribute('datetime',String(p.date||''));
         var meta=el('p','blog-meta');
         meta.append(time,document.createTextNode(' · '+categoryOf(p)+' · '+readMinutes(p)+'분'));
-        var viewLabel=el('span','story-card-views');
-        viewLabel.dataset.storySlug=String(p.url||p.id).replace(/\.html$/,'');
-        setViewLabel(viewLabel);
-        meta.appendChild(viewLabel);
         copy.append(el('h2',null,String(p.title||'(제목 없음)')));
         if(p.summary)copy.appendChild(el('p','blog-summary',String(p.summary)));
         copy.appendChild(meta);
@@ -135,19 +129,6 @@
       if(window.activateReveal)window.activateReveal(cards);
       else cards.forEach(function(card){card.classList.add('is-visible');});
     }
-    function setViewLabel(label){
-      if(!viewCounts)return;
-      var slug=label.dataset.storySlug;
-      var count=Object.prototype.hasOwnProperty.call(viewCounts,slug)?viewCounts[slug]:0;
-      label.textContent=' · 조회수 '+viewFormat.format(count);
-    }
-    fetch('/api/story-views').then(function(response){
-      if(!response.ok)throw new Error('View counts unavailable');
-      return response.json();
-    }).then(function(counts){
-      viewCounts=counts;
-      document.querySelectorAll('.story-card-views').forEach(setViewLabel);
-    }).catch(function(){});
     function applySearch(){
       var query=input.value.trim();
       var normalizedQuery=normalize(query);
@@ -189,3 +170,4 @@
   <script src="../script.js"></script>
 </body>
 </html>
+
