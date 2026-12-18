@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://noribox.org/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://noribox.org/about</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://noribox.org/products</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://noribox.org/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://noribox.org/about</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://noribox.org/products</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://noribox.org/reviews/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://noribox.org/contact</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://noribox.org/story/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://noribox.org/contact</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://noribox.org/story/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://noribox.org/story/arcade-fighting-culture-1990s</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://noribox.org/story/snow-bros-two-player-arcade</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://noribox.org/story/home-arcade-screen-black-bars</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://noribox.org/story/home-arcade-family-game-records</loc><lastmod>2026-12-16</lastmod></url>
@@ -1738,4 +1739,3 @@
   <url><loc>https://noribox.org/reviews/33</loc><lastmod>2025-03-20</lastmod></url>
   <url><loc>https://noribox.org/reviews/32</loc><lastmod>2025-03-20</lastmod></url>
 </urlset>
-
