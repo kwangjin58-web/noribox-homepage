@@ -274,26 +274,11 @@ function recordStoryView() {
   if (!slug) return;
 
   const key = 'noribox:story-view:' + slug;
-  const label = document.createElement('span');
-  label.className = 'post-author';
-  const date = article.querySelector('.post-head time');
-  if (!date || article.querySelector('[data-story-views]')) return;
-  label.dataset.storyViews = '';
-  date.after(label);
-
-  const showCount = count => {
-    if (Number.isSafeInteger(count) && count >= 0) {
-      label.textContent = ' · 조회수 ' + count.toLocaleString('ko-KR');
-    }
-  };
   let recentView;
   try {
     recentView = JSON.parse(sessionStorage.getItem(key));
   } catch {}
   if (recentView && Date.now() - recentView.time < 30 * 60 * 1000) {
-    showCount(recentView.count);
-    fetch('/api/story-views').then(response => response.ok ? response.json() : null)
-      .then(counts => { if (counts) showCount(Math.max(counts[slug] ?? 0, recentView.count)); }).catch(() => {});
     return;
   }
 
@@ -301,7 +286,6 @@ function recordStoryView() {
     .then(response => response.ok ? response.json() : null)
     .then(result => {
       if (!result) return;
-      showCount(result.count);
       try { sessionStorage.setItem(key, JSON.stringify({ time: Date.now(), count: result.count })); } catch {}
     }).catch(() => {});
 }
@@ -312,3 +296,4 @@ if (document.readyState === 'loading') {
 } else {
   recordStoryView();
 }
+
