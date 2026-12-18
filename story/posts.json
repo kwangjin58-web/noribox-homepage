@@ -16,6 +16,12 @@
     "images": [
       {
         "beforeHeading": "눈사람 형제의 시원한 모험",
+        "src": "../assets/images/magazine-snow-bros-cover.svg",
+        "alt": "두 친구가 함께 오락기를 즐기는 복고풍 오락실과 눈송이 일러스트",
+        "caption": "오락실의 추억을 담아 제작한 AI 생성 이미지입니다."
+      },
+      {
+        "beforeHeading": "눈사람 형제의 시원한 모험",
         "src": "https://www.toaplangames.co.jp/dcms_media/image/SnowBros02-2.jpg",
         "alt": "스노우 브라더스에서 눈사람이 적을 향해 눈을 뿌리는 아케이드 게임 화면",
         "caption": "스노우 브라더스 오리지널 아케이드 플레이 화면. 출처: TATSUJIN 공식 게임 소개."
