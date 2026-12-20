@@ -17,6 +17,7 @@
 
 ## 이야기(블로그)
 
+- [같은 게임의 버전 이름이 여러 개일 때 어떻게 구분하나요?](https://noribox.org/story/home-arcade-game-versions): 게임 제목 뒤의 지역명과 개정 표기를 살펴보고 시작 화면, 언어, 조작과 규칙을 비교하세요.
 - [1990년대 오락실 대전 문화: 친구의 한 판을 지켜보던 즐거움](https://noribox.org/story/arcade-fighting-culture-1990s): 한 화면을 사이에 두고 겨루던 두 사람, 뒤에서 숨죽여 지켜보던 친구들. 1990년대 오락실 대전게임 문화가 남긴 추억을 돌아봅니다.
 - [스노우 브라더스: 눈덩이 하나로 친구와 함께 달리던 오락실 게임](https://noribox.org/story/snow-bros-two-player-arcade): 적을 눈덩이로 만들고 시원하게 굴리던 스노우 브라더스. 2인 협력과 연쇄 공격이 즐거운 1990년 오락실 게임을 소개합니다.
 - [오락기 화면에 검은 여백이 보이면 무엇을 확인하나요?](https://noribox.org/story/home-arcade-screen-black-bars): 메뉴와 다른 게임에도 같은 여백이 생기는지 비교하고, 게임 비율과 화면 크기 설정을 차례로 확인하세요.
@@ -46,7 +47,6 @@
 - [가정용 오락기 화면 크기는 어떻게 비교해야 하나요?](https://noribox.org/story/compare-home-arcade-screen-size): 가정용 오락기 화면 크기는 숫자만 보지 말고 실제 조작 위치의 거리와 눈높이, 본체 전체 크기, 설치 공간을 함께 비교하세요.
 - [가정용 오락기의 구성품은 어떻게 확인해야 하나요?](https://noribox.org/story/check-home-arcade-components): 가정용 오락기의 구성품은 주문 내역의 제품명과 옵션을 기준으로 본체·전원·화면·조작 관련 부품과 별도 구매품을 나누어 확인하세요.
 - [오락기 설치 뒤 처음 점검할 것은 무엇인가요?](https://noribox.org/story/first-checks-after-home-arcade-installation): 오락기 설치 뒤에는 외관과 흔들림, 주문 구성품, 화면·소리·조작 반응을 순서대로 확인하고 결과를 사진과 메모로 남기세요.
-- [가정용 오락기 전원 연결은 무엇을 확인해야 하나요?](https://noribox.org/story/home-arcade-power-connection-checks): 가정용 오락기는 제품에 맞는 전원선인지 확인하고 콘센트와 멀티탭 상태, 케이블 동선, 첫 작동 반응을 차례로 살펴야 합니다.
 
 ## 구매후기
 
