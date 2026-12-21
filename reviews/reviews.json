@@ -3,6 +3,10 @@
   "cafeId": 31425115,
   "menuId": 9,
   "seenArticleIds": [
+    4194,
+    4193,
+    4192,
+    4191,
     4188,
     4184,
     4178,
@@ -1613,6 +1617,101 @@
     32
   ],
   "reviews": [
+    {
+      "id": 4194,
+      "title": "로켓배송 주문 다음날 도착 감사합니다. 디자인도 심플하",
+      "date": "2026-12-21",
+      "body": "로켓배송 주문 다음날 도착 감사합니다.\n\n디자인도 심플하니 이뻐요. 전에산제품보다 확실히 좋습니다.\n\n신형이라 확실히 틀리네요\n\n노리박스 신형HX 32+ 스탠드형 가정용오락기 강화유리 화이트 오락실게임기",
+      "images": [
+        {
+          "url": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMjFfNjIg/MDAxNzk3ODA4NTk2OTEw.bD64mCTaD7Kctom9fGcztJq8CsCP2Onec4_6AAGRvu4g.rRekCugoToJ2AuAGeMuiPHrTLb9eOgfXlrB04eO8bIEg.JPEG/image.jpg",
+          "width": 740,
+          "height": 986
+        },
+        {
+          "url": "https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fgi.esmplus.com%2Fkwangjin58%2Fcafe%2F%25EC%25A7%2584%25EC%25A7%259C%25ED%259B%2584%25EA%25B8%25B0%25EB%25A5%25BC%25EA%25B7%25B8%25EB%258C%2580%25EB%25A1%259C.jpg%22",
+          "width": null,
+          "height": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://smartstore.naver.com/kjshop2/products/5744831210",
+          "label": "노리박스 신형HX 32+ 스탠드형 가정용오락기 강화유리 화이트 오락실게임기"
+        }
+      ],
+      "originalUrl": "https://cafe.naver.com/f-e/cafes/31425115/articles/4194?menuid=9"
+    },
+    {
+      "id": 4193,
+      "title": "게임기 잘되고 의자도 넘 튼튼하고 좋아요 ㅎㅎ",
+      "date": "2026-12-21",
+      "body": "게임기 잘되고 의자도 넘 튼튼하고 좋아요 ㅎㅎ\n\n가볍고 튼튼한 이케아 스툴 의자",
+      "images": [
+        {
+          "url": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMjFfMjAw/MDAxNzk3ODA4NTc4MzU4.wKM7ZMDFKBuNWOOibFaylVvNvDXv9uPax_4gavRrGgog.blp6xKtdQUVgs5kHWIFgJ46hMFhCA5pu3FP8f-Zj1Osg.JPEG/image.jpeg",
+          "width": 740,
+          "height": 986
+        },
+        {
+          "url": "https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fgi.esmplus.com%2Fkwangjin58%2Fcafe%2F%25EC%25A7%2584%25EC%25A7%259C%25ED%259B%2584%25EA%25B8%25B0%25EB%25A5%25BC%25EA%25B7%25B8%25EB%258C%2580%25EB%25A1%259C.jpg%22",
+          "width": null,
+          "height": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://smartstore.naver.com/kjshop2/products/4978873685",
+          "label": "가볍고 튼튼한 이케아 스툴 의자"
+        }
+      ],
+      "originalUrl": "https://cafe.naver.com/f-e/cafes/31425115/articles/4193?menuid=9"
+    },
+    {
+      "id": 4192,
+      "title": "역시 게임할때는 코인이 있어야 더 재밌네요 ㅎㅎ 너무",
+      "date": "2026-12-21",
+      "body": "역시 게임할때는 코인이 있어야 더 재밌네요 ㅎㅎ\n\n너무 좋아요 ^^\n\n오락기 코인 아케이드 오락실 게임기 동전 (100개)",
+      "images": [
+        {
+          "url": "https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fgi.esmplus.com%2Fkwangjin58%2Fcafe%2F%25EC%25A7%2584%25EC%25A7%259C%25ED%259B%2584%25EA%25B8%25B0%25EB%25A5%25BC%25EA%25B7%25B8%25EB%258C%2580%25EB%25A1%259C.jpg%22",
+          "width": null,
+          "height": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://smartstore.naver.com/kjshop2/products/5940977311",
+          "label": "오락기 코인 아케이드 오락실 게임기 동전 (100개)"
+        }
+      ],
+      "originalUrl": "https://cafe.naver.com/f-e/cafes/31425115/articles/4192?menuid=9"
+    },
+    {
+      "id": 4191,
+      "title": "게임이 너무 많아요~ ㅁ자까지 1시간동안 보다가..포기",
+      "date": "2026-12-21",
+      "body": "게임이 너무 많아요~ ㅁ자까지 1시간동안 보다가..포기..ㅋ 잘쓸게요~\n\n노리박스 신형HX 32+ 스탠드형 화이트 오락실게임기",
+      "images": [
+        {
+          "url": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMjFfMjQz/MDAxNzk3ODA4NTQ1NTQ0.704EXFo3nm6QUFMj4t1N39K6hMYqxnSOyuXkHEXu_nEg.3_zX6OFdxJGT9cZkt-UjftYNIvKBN0VqB-_eiQ9qXu8g.PNG/image.png",
+          "width": 317,
+          "height": 508
+        },
+        {
+          "url": "https://dthumb-phinf.pstatic.net/?src=%22https%3A%2F%2Fgi.esmplus.com%2Fkwangjin58%2Fcafe%2F%25EC%25A7%2584%25EC%25A7%259C%25ED%259B%2584%25EA%25B8%25B0%25EB%25A5%25BC%25EA%25B7%25B8%25EB%258C%2580%25EB%25A1%259C.jpg%22",
+          "width": null,
+          "height": null
+        }
+      ],
+      "links": [
+        {
+          "url": "https://smartstore.naver.com/kjshop2/products/5744848136",
+          "label": "노리박스 신형HX 32+ 스탠드형 화이트 오락실게임기"
+        }
+      ],
+      "originalUrl": "https://cafe.naver.com/f-e/cafes/31425115/articles/4191?menuid=9"
+    },
     {
       "id": 4188,
       "title": "먼저 빠른 배송 너무 좋아요. 게임기 켜자마자 작동도",
