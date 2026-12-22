@@ -100,3 +100,49 @@
   .reviews-main .review-pagination { flex-wrap: wrap; gap: 5px; }
   .reviews-main .review-pagination a, .reviews-main .review-pagination strong { min-width: 34px; height: 34px; }
 }
+
+/* Search spans the entire published review archive, while the static list remains available. */
+.review-search-form {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  width: min(100%, 720px);
+  margin: 0 0 23px;
+}
+.review-search-field {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 13px;
+  border: 1px solid var(--nb-line);
+  border-radius: 7px;
+  background: white;
+  color: var(--nb-muted);
+}
+.review-search-field:focus-within { border-color: var(--nb-blue); outline: 2px solid #748bff; outline-offset: 2px; }
+.review-search-icon { width: 16px; height: 16px; flex: 0 0 16px; display: block; position: relative; color: var(--nb-muted); border: 2px solid currentColor; border-radius: 50%; margin-right: 3px; }
+.review-search-icon::after { content: ''; position: absolute; display: block; width: 7px; height: 2px; right: -6px; bottom: -3px; transform: rotate(45deg); border-radius: 2px; background: currentColor; }
+.review-search-field input { width: 100%; min-width: 0; min-height: 46px; padding: 10px 0; border: 0; outline: none; background: transparent; color: var(--nb-ink); font-size: 16px; }
+.review-search-field input:focus-visible { outline: none; }
+.review-search-field input::-webkit-search-cancel-button { appearance: none; }
+.review-search-clear { padding: 0; display: grid; place-items: center; flex: 0 0 30px; width: 30px; height: 30px; border-radius: 50%; border: 0; background: #eef1f6; color: #52637a; font-size: 22px; line-height: 1; cursor: pointer; }
+.review-search-submit { min-height: 48px; min-width: 86px; padding: 10px 19px; border: 1px solid var(--nb-accent); border-radius: 7px; background: var(--nb-accent); color: var(--nb-ink); font-size: 15px; font-weight: 800; white-space: nowrap; cursor: pointer; }
+.review-search-submit:hover { border-color: #b7e933; background: #b7e933; }
+.review-search-status { margin: 0 0 16px; color: #65748a; font-size: 14px; }
+.review-search-empty { grid-column: 1 / -1; padding: 46px 20px; border: 1px solid var(--nb-line); border-radius: 10px; background: var(--nb-surface); color: #61718b; text-align: center; font-size: 16px; }
+.review-search-pagination { display: flex; flex-wrap: wrap; justify-content: center; gap: 7px; padding-top: 42px; }
+.review-search-pagination button { min-width: 40px; height: 40px; padding: 0 10px; border: 1px solid var(--nb-line); border-radius: 6px; background: white; color: #58677b; font-size: 14px; font-weight: 700; cursor: pointer; }
+.review-search-pagination button:hover:not(:disabled) { border-color: var(--nb-blue); color: var(--nb-blue); }
+.review-search-pagination button[aria-current='page'] { color: white; border-color: var(--nb-ink); background: var(--nb-ink); }
+.review-search-pagination button:disabled { opacity: .42; cursor: not-allowed; }
+.review-pagination[hidden], .review-search-pagination[hidden], .review-search-status[hidden], .review-search-clear[hidden] { display: none !important; }
+@media (max-width: 600px) {
+  .review-search-form { gap: 8px; margin-bottom: 18px; }
+  .review-search-field { padding: 0 11px; gap: 9px; }
+  .review-search-field input { font-size: 15px; }
+  .review-search-submit { min-width: 62px; padding: 9px 12px; font-size: 14px; }
+  .review-search-pagination { gap: 5px; padding-top: 28px; }
+  .review-search-pagination button { min-width: 34px; height: 34px; padding: 0 7px; }
+}
