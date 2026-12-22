@@ -1,4 +1,4 @@
-const data = { products: [], collectedAt: "" };
+const data = { products: [] };
 const money = (value) => `${new Intl.NumberFormat("ko-KR").format(value)}원`;
 const esc = (value) =>
   String(value ?? "").replace(
@@ -63,7 +63,7 @@ function renderProducts() {
     matching.slice(0, visibleCount).map(productCard).join("") ||
     '<p class="empty-state">검색 조건에 맞는 제품이 없습니다. 다른 제품명이나 유형을 선택해 보세요.</p>';
   $("#product-status").textContent =
-    `${matching.length}개 제품 중 ${Math.min(visibleCount, matching.length)}개 표시 · ${data.collectedAt} 기준`;
+    `${matching.length}개 제품 중 ${Math.min(visibleCount, matching.length)}개 표시`;
   const moreButton = $("#load-more");
   if (moreButton) moreButton.hidden = matching.length <= visibleCount;
   $("#filters").innerHTML = categories
@@ -104,7 +104,7 @@ function showProduct(id) {
 function showCompare() {
   const items = [...selected].map((id) => products[id]);
   $("#compare-dialog-content").innerHTML =
-    `<span class="eyebrow">COMPARE ARCADES</span><h2>제품 비교하기</h2>${items.length === 0 ? '<p class="empty-state">제품 카드의 비교하기 체크박스로 최대 3개의 제품을 선택해 주세요.</p>' : `<p style="margin-bottom:20px;color:#68778a">${items.length === 1 ? "하나 이상의 제품을 추가 선택하면 여러 제품을 비교할 수 있습니다." : "선택한 제품의 유형과 가격을 한눈에 비교하세요."} 가격 기준일 ${esc(data.collectedAt)}</p><div class="compare-grid">${items.map((p) => `<article class="compare-item"><img src="${esc(imageOf(p))}" alt="${esc(p.name)}"><h3>${esc(p.name)}</h3><dl><dt>제품 유형</dt><dd>${esc(p.category)}</dd><dt>가격</dt><dd>${money(p.price)}</dd><dt>상세 정보</dt><dd><a class="purchase-link" href="${esc(p.url)}" target="_blank" rel="noopener">판매 페이지 ↗</a></dd></dl></article>`).join("")}</div>`}`;
+    `<span class="eyebrow">COMPARE ARCADES</span><h2>제품 비교하기</h2>${items.length === 0 ? '<p class="empty-state">제품 카드의 비교하기 체크박스로 최대 3개의 제품을 선택해 주세요.</p>' : `<p style="margin-bottom:20px;color:#68778a">${items.length === 1 ? "하나 이상의 제품을 추가 선택하면 여러 제품을 비교할 수 있습니다." : "선택한 제품의 유형과 가격을 한눈에 비교하세요."}</p><div class="compare-grid">${items.map((p) => `<article class="compare-item"><img src="${esc(imageOf(p))}" alt="${esc(p.name)}"><h3>${esc(p.name)}</h3><dl><dt>제품 유형</dt><dd>${esc(p.category)}</dd><dt>가격</dt><dd>${money(p.price)}</dd><dt>상세 정보</dt><dd><a class="purchase-link" href="${esc(p.url)}" target="_blank" rel="noopener">판매 페이지 ↗</a></dd></dl></article>`).join("")}</div>`}`;
   $("#compare-dialog").showModal();
 }
 
@@ -190,7 +190,6 @@ async function loadProducts() {
     if (!Array.isArray(payload.products) || !payload.products.length)
       throw new Error("제품 정보 없음");
     data.products = payload.products;
-    data.collectedAt = payload.collectedAt || "";
     products = data.products.map((product, id) => ({
       ...product,
       id,
@@ -211,7 +210,7 @@ async function loadProducts() {
       $("#featured-quick").disabled = false;
     }
     const catalogCount = $("[data-product-count]");
-    if (catalogCount) catalogCount.textContent = "전체 " + products.length + "개 제품 · " + data.collectedAt + " 기준";
+    if (catalogCount) catalogCount.textContent = "전체 " + products.length + "개 제품";
     renderProducts();
     if ($("#finder-dialog").open && answers.length === 0) renderFinder();
   } catch {
