@@ -5,6 +5,28 @@ const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').match
 
 const isAdminPage = window.location.pathname.replace(/\/+$/, '').endsWith('/story/admin.html');
 
+// Reuse the existing navigation markup on every public subpage and add the homepage's shared header controls.
+if (header && nav && !isAdminPage) {
+  const announcement = document.createElement('div');
+  announcement.className = 'subpage-announcement';
+  announcement.innerHTML = '<span class="status-dot" aria-hidden="true"></span><span>노리박스 공식 홈페이지</span><span class="status-divider" aria-hidden="true"></span><span>평일 09:00~18:00 · 주말 및 공휴일 상담 가능</span><a href="tel:024041404">02-404-1404</a>';
+  header.before(announcement);
+
+  const headerActions = document.createElement('div');
+  headerActions.className = 'subpage-header-actions';
+  headerActions.innerHTML = '<a class="subpage-search-link" href="/#products" aria-label="제품 검색"><span class="search-symbol" aria-hidden="true"></span></a><a class="subpage-store-link" href="https://www.noribox.kr/" target="_blank" rel="noopener">공식 스토어 <span aria-hidden="true">↗</span></a>';
+  header.append(headerActions);
+  const productNavLink = [...nav.querySelectorAll('a')].find(link => link.textContent.trim() === '제품');
+  const brandNavLink = [...nav.querySelectorAll('a')].find(link => link.textContent.trim() === '브랜드소개');
+  if (productNavLink && brandNavLink) nav.insertBefore(productNavLink, brandNavLink);
+
+  // Older generated reviews call the magazine "이야기". Its destination is kept intact.
+  for (const link of nav.querySelectorAll('a')) {
+    if (link.textContent.trim() === '이야기') link.textContent = '매거진';
+  }
+}
+
+
 if (!isAdminPage && !document.querySelector('script[data-naver-analytics]')) {
   window.wcs_add = window.wcs_add || {};
   window.wcs_add.wa = '1c321ed900665e0';
@@ -297,3 +319,26 @@ if (document.readyState === 'loading') {
   recordStoryView();
 }
 
+// Some Naver thumbnail proxy URLs expire while their original HTTPS image remains available.
+for (const image of document.querySelectorAll(".home-review-card img, .review-card-media img, .review-images img")) {
+  const thumbnail = new URL(image.src);
+  if (thumbnail.hostname !== "dthumb-phinf.pstatic.net") continue;
+  const source = thumbnail.searchParams.get("src")?.replace(/^"|"$/g, "");
+  if (!source) continue;
+  try {
+    const original = new URL(source);
+    if (
+      original.protocol !== "https:" ||
+      original.username ||
+      original.password
+    )
+      continue;
+    const useOriginal = () => {
+      image.src = original.href;
+    };
+    image.addEventListener("error", useOriginal, { once: true });
+    if (image.complete && !image.naturalWidth) useOriginal();
+  } catch {
+    /* Keep the imported thumbnail when the source is invalid. */
+  }
+}

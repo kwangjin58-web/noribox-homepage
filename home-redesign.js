@@ -343,27 +343,3 @@ document.querySelectorAll("dialog").forEach((dialog) =>
 updateCompare();
 loadProducts();
 loadStories();
-
-// Some Naver thumbnail proxy URLs expire while their original HTTPS image remains available.
-for (const image of document.querySelectorAll(".home-review-card img")) {
-  const thumbnail = new URL(image.src);
-  if (thumbnail.hostname !== "dthumb-phinf.pstatic.net") continue;
-  const source = thumbnail.searchParams.get("src")?.replace(/^"|"$/g, "");
-  if (!source) continue;
-  try {
-    const original = new URL(source);
-    if (
-      original.protocol !== "https:" ||
-      original.username ||
-      original.password
-    )
-      continue;
-    const useOriginal = () => {
-      image.src = original.href;
-    };
-    image.addEventListener("error", useOriginal, { once: true });
-    if (image.complete && !image.naturalWidth) useOriginal();
-  } catch {
-    /* Keep the imported thumbnail when the source is invalid. */
-  }
-}
