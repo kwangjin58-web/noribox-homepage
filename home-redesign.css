@@ -371,10 +371,38 @@ button:disabled {
   transform: translateY(-3px);
   box-shadow: 0 12px 30px #232c401a;
 }
-.type-card img {
-  height: 245px;
-  object-fit: cover;
+.type-card-media {
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+.type-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
   object-position: center;
+}
+.type-card-media--stand {
+  background: linear-gradient(180deg, #c4c6cf, #d6d8e0);
+}
+.type-card-media--stand img {
+  width: 76%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent);
+}
+.type-card-media--seated img {
+  transform: scale(1.06);
+}
+.type-card-media--tv img {
+  object-fit: cover;
+  object-position: 50% 66%;
 }
 .type-card > div {
   padding: 24px;
@@ -712,9 +740,6 @@ button:disabled {
     font-size: 14px;
     gap: 6px;
   }
-  .type-card img {
-    height: 205px;
-  }
 }
 @media (max-width: 820px) {
   .navwrap nav {
@@ -776,9 +801,6 @@ button:disabled {
   }
   .type-card h3 {
     font-size: 23px;
-  }
-  .type-card img {
-    height: 170px;
   }
   .feature-picture {
     min-height: 340px;
@@ -979,9 +1001,6 @@ button:disabled {
   .type-grid {
     grid-template-columns: 1fr;
     gap: 16px;
-  }
-  .type-card img {
-    height: 210px;
   }
   .type-card > div {
     padding: 21px;
