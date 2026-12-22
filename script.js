@@ -14,7 +14,7 @@ if (header && nav && !isAdminPage) {
 
   const headerActions = document.createElement('div');
   headerActions.className = 'subpage-header-actions';
-  headerActions.innerHTML = '<a class="subpage-search-link" href="/#products" aria-label="제품 검색"><span class="search-symbol" aria-hidden="true"></span></a><a class="subpage-store-link" href="https://www.noribox.kr/" target="_blank" rel="noopener">공식 스토어 <span aria-hidden="true">↗</span></a>';
+  headerActions.innerHTML = '<a class="subpage-search-link" href="/products#products" aria-label="제품 검색"><span class="search-symbol" aria-hidden="true"></span></a><a class="subpage-store-link" href="https://www.noribox.kr/" target="_blank" rel="noopener">공식 스토어 <span aria-hidden="true">↗</span></a>';
   header.append(headerActions);
   const productNavLink = [...nav.querySelectorAll('a')].find(link => link.textContent.trim() === '제품');
   const brandNavLink = [...nav.querySelectorAll('a')].find(link => link.textContent.trim() === '브랜드소개');
