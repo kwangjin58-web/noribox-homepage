@@ -17,6 +17,7 @@
 
 ## 이야기(블로그)
 
+- [오락기에서 이어하기와 새로 시작하기는 어떻게 구분하나요?](https://noribox.org/story/home-arcade-continue-or-new-game): 게임이 끝난 직후의 이어하기, 저장한 진행 상태 불러오기, 처음부터 시작하기를 화면의 선택 항목으로 구분하세요.
 - [메탈슬러그: 친구와 함께 달리던 1996년 오락실 액션](https://noribox.org/story/metal-slug-1996-arcade): 포로가 건네는 무기, 통통 튀는 전차, 화면을 가득 채운 보스. 1996년 메탈슬러그의 손맛과 2인 플레이의 재미를 돌아봅니다.
 - [같은 게임의 버전 이름이 여러 개일 때 어떻게 구분하나요?](https://noribox.org/story/home-arcade-game-versions): 게임 제목 뒤의 지역명과 개정 표기를 살펴보고 시작 화면, 언어, 조작과 규칙을 비교하세요.
 - [1990년대 오락실 대전 문화: 친구의 한 판을 지켜보던 즐거움](https://noribox.org/story/arcade-fighting-culture-1990s): 한 화면을 사이에 두고 겨루던 두 사람, 뒤에서 숨죽여 지켜보던 친구들. 1990년대 오락실 대전게임 문화가 남긴 추억을 돌아봅니다.
@@ -46,7 +47,6 @@
 - [오락기 케이블은 어떻게 정리해야 하나요?](https://noribox.org/story/organize-home-arcade-cables): 오락기 케이블은 전원·화면·조작부 연결선으로 구분하고 양쪽 단자를 표시한 뒤, 통풍구와 이동 통로를 피해 여유 있게 고정하세요.
 - [오락기 주변 통풍 공간은 어떻게 확인해야 하나요?](https://noribox.org/story/check-home-arcade-ventilation-space): 오락기 주변 통풍 공간은 제품별 통풍구 위치를 먼저 확인하고 벽·가구·커튼·케이블이 공기 흐름을 가리지 않도록 배치해야 합니다.
 - [가정용 오락기 화면 크기는 어떻게 비교해야 하나요?](https://noribox.org/story/compare-home-arcade-screen-size): 가정용 오락기 화면 크기는 숫자만 보지 말고 실제 조작 위치의 거리와 눈높이, 본체 전체 크기, 설치 공간을 함께 비교하세요.
-- [가정용 오락기의 구성품은 어떻게 확인해야 하나요?](https://noribox.org/story/check-home-arcade-components): 가정용 오락기의 구성품은 주문 내역의 제품명과 옵션을 기준으로 본체·전원·화면·조작 관련 부품과 별도 구매품을 나누어 확인하세요.
 
 ## 구매후기
 
