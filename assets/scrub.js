@@ -153,9 +153,10 @@
     var tick = false;
     function progress() {
       var r = sc.getBoundingClientRect();
-      var range = sc.offsetHeight - innerHeight;
+      var stickyTop = parseFloat(getComputedStyle(stage).top) || 0;
+      var range = sc.offsetHeight - stage.offsetHeight;
       if (range <= 0) return 0;
-      return clamp(-r.top / range, 0, 1);
+      return clamp((stickyTop - r.top) / range, 0, 1);
     }
     function render() {
       tick = false;
@@ -165,8 +166,9 @@
       sc.style.setProperty('--cue', p > 0.02 ? 0 : 1);
       bands.forEach(function (b) {
         var a = parseFloat(b.dataset.a), z = parseFloat(b.dataset.b);
-        if (isNaN(a) || isNaN(z)) { b.classList.add('on'); return; }
-        b.classList.toggle('on', p >= a && p <= z);
+        var visible = isNaN(a) || isNaN(z) || (p >= a && p <= z);
+        b.classList.toggle('on', visible);
+        b.inert = !visible;
       });
       if (!driving) { driving = true; requestAnimationFrame(drive); }
     }
