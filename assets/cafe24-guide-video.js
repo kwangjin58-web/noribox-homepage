@@ -5,6 +5,11 @@
   if (!guidePage || !['noribox.kr', 'www.noribox.kr'].includes(location.hostname)) return;
 
   function renderPlayers() {
+    // The guest-post delete help has width:100% and 22px of padding in the
+    // Cafe24 guide detail skin. Keep the message visible within its parent.
+    for (const help of document.querySelectorAll('.xans-board-read-1002 .ec-base-table.typeWrite .ec-base-help.txtInfo')) {
+      help.style.boxSizing = 'border-box';
+    }
     for (const link of document.querySelectorAll('article a[data-noribox-video]')) {
       const article = link.closest('article');
       const original = [...article.querySelectorAll('a[href^="https://noribox.org/story/"]')]
