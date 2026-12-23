@@ -17,6 +17,7 @@
 
 ## 이야기(블로그)
 
+- [갤러그는 왜 전투기를 일부러 잡히게 했을까? 1981년 오락실 슈팅](https://noribox.org/story/galaga-1981-dual-fighter): 적에게 붙잡힌 전투기를 구출해 두 대로 싸우는 갤러그. 1981년 남코의 슈팅 게임이 남긴 손맛을 실제 플레이 화면과 함께 돌아봅니다.
 - [오락기에서 이어하기와 새로 시작하기는 어떻게 구분하나요?](https://noribox.org/story/home-arcade-continue-or-new-game): 게임이 끝난 직후의 이어하기, 저장한 진행 상태 불러오기, 처음부터 시작하기를 화면의 선택 항목으로 구분하세요.
 - [메탈슬러그: 친구와 함께 달리던 1996년 오락실 액션](https://noribox.org/story/metal-slug-1996-arcade): 포로가 건네는 무기, 통통 튀는 전차, 화면을 가득 채운 보스. 1996년 메탈슬러그의 손맛과 2인 플레이의 재미를 돌아봅니다.
 - [같은 게임의 버전 이름이 여러 개일 때 어떻게 구분하나요?](https://noribox.org/story/home-arcade-game-versions): 게임 제목 뒤의 지역명과 개정 표기를 살펴보고 시작 화면, 언어, 조작과 규칙을 비교하세요.
@@ -46,7 +47,6 @@
 - [가정용 오락기 의자와 받침대는 어떻게 고르나요?](https://noribox.org/story/choose-home-arcade-chair-and-stand): 가정용 오락기 의자는 발과 팔이 안정되는 높이로 고르고, 받침대는 정확한 제품의 크기와 지지면이 맞는지 확인해야 합니다.
 - [오락기 케이블은 어떻게 정리해야 하나요?](https://noribox.org/story/organize-home-arcade-cables): 오락기 케이블은 전원·화면·조작부 연결선으로 구분하고 양쪽 단자를 표시한 뒤, 통풍구와 이동 통로를 피해 여유 있게 고정하세요.
 - [오락기 주변 통풍 공간은 어떻게 확인해야 하나요?](https://noribox.org/story/check-home-arcade-ventilation-space): 오락기 주변 통풍 공간은 제품별 통풍구 위치를 먼저 확인하고 벽·가구·커튼·케이블이 공기 흐름을 가리지 않도록 배치해야 합니다.
-- [가정용 오락기 화면 크기는 어떻게 비교해야 하나요?](https://noribox.org/story/compare-home-arcade-screen-size): 가정용 오락기 화면 크기는 숫자만 보지 말고 실제 조작 위치의 거리와 눈높이, 본체 전체 크기, 설치 공간을 함께 비교하세요.
 
 ## 구매후기
 
