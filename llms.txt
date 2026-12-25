@@ -17,6 +17,7 @@
 
 ## 이야기(블로그)
 
+- [가정용 오락기에서 한 사람이 번갈아 두 캐릭터를 조작할 수 있나요?](https://noribox.org/story/home-arcade-alternate-two-players): 게임이 교대 플레이를 지원하면 한 사람이 차례에 맞춰 조작할 수 있습니다. 동시 플레이와 구분해 확인하세요.
 - [갤러그는 왜 전투기를 일부러 잡히게 했을까? 1981년 오락실 슈팅](https://noribox.org/story/galaga-1981-dual-fighter): 적에게 붙잡힌 전투기를 구출해 두 대로 싸우는 갤러그. 1981년 남코의 슈팅 게임이 남긴 손맛을 실제 플레이 화면과 함께 돌아봅니다.
 - [오락기에서 이어하기와 새로 시작하기는 어떻게 구분하나요?](https://noribox.org/story/home-arcade-continue-or-new-game): 게임이 끝난 직후의 이어하기, 저장한 진행 상태 불러오기, 처음부터 시작하기를 화면의 선택 항목으로 구분하세요.
 - [메탈슬러그: 친구와 함께 달리던 1996년 오락실 액션](https://noribox.org/story/metal-slug-1996-arcade): 포로가 건네는 무기, 통통 튀는 전차, 화면을 가득 채운 보스. 1996년 메탈슬러그의 손맛과 2인 플레이의 재미를 돌아봅니다.
@@ -46,7 +47,6 @@
 - [오락기 사용 시간을 가족과 어떻게 정하면 좋나요?](https://noribox.org/story/set-family-home-arcade-play-time): 가족의 오락기 사용 시간은 주중과 주말 기준, 한 차례의 종료 시점, 번갈아 쓰는 순서와 기록 방법을 함께 정하면 관리하기 쉽습니다.
 - [가정용 오락기 의자와 받침대는 어떻게 고르나요?](https://noribox.org/story/choose-home-arcade-chair-and-stand): 가정용 오락기 의자는 발과 팔이 안정되는 높이로 고르고, 받침대는 정확한 제품의 크기와 지지면이 맞는지 확인해야 합니다.
 - [오락기 케이블은 어떻게 정리해야 하나요?](https://noribox.org/story/organize-home-arcade-cables): 오락기 케이블은 전원·화면·조작부 연결선으로 구분하고 양쪽 단자를 표시한 뒤, 통풍구와 이동 통로를 피해 여유 있게 고정하세요.
-- [오락기 주변 통풍 공간은 어떻게 확인해야 하나요?](https://noribox.org/story/check-home-arcade-ventilation-space): 오락기 주변 통풍 공간은 제품별 통풍구 위치를 먼저 확인하고 벽·가구·커튼·케이블이 공기 흐름을 가리지 않도록 배치해야 합니다.
 
 ## 구매후기
 
