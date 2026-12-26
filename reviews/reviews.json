@@ -3,6 +3,7 @@
   "cafeId": 31425115,
   "menuId": 9,
   "seenArticleIds": [
+    4205,
     4204,
     4203,
     4200,
@@ -1623,6 +1624,15 @@
     32
   ],
   "reviews": [
+    {
+      "id": 4205,
+      "title": "너무 좋아합니다!",
+      "date": "2026-12-25",
+      "body": "j2모델샀어요 애들도좋아하고 저도좋네요 ㅎㅎ\n\n궁금한건 앞으로 업데이트나 게임추가는 레볼루션 rv로하면되나요?",
+      "images": [],
+      "links": [],
+      "originalUrl": "https://cafe.naver.com/f-e/cafes/31425115/articles/4205?menuid=9"
+    },
     {
       "id": 4204,
       "title": "캠핑장에서 스텐바이미에 연결해서 했는데 전혀 어려운거",
