@@ -288,37 +288,6 @@ document.querySelectorAll('[data-year]').forEach((element) => {
   element.textContent = new Date().getFullYear();
 });
 
-function recordStoryView() {
-  const path = location.pathname.match(/^\/story\/([a-z0-9-]+)(?:\.html)?\/?$/);
-  const article = document.querySelector('article.post-article');
-  if (!path || !article) return;
-  const slug = path[1] === 'post' ? article.dataset.storySlug : path[1];
-  if (!slug) return;
-
-  const key = 'noribox:story-view:' + slug;
-  let recentView;
-  try {
-    recentView = JSON.parse(sessionStorage.getItem(key));
-  } catch {}
-  if (recentView && Date.now() - recentView.time < 30 * 60 * 1000) {
-    return;
-  }
-
-  fetch('/api/story-views?slug=' + encodeURIComponent(slug), { method: 'POST', keepalive: true })
-    .then(response => response.ok ? response.json() : null)
-    .then(result => {
-      if (!result) return;
-      try { sessionStorage.setItem(key, JSON.stringify({ time: Date.now(), count: result.count })); } catch {}
-    }).catch(() => {});
-}
-
-document.addEventListener('story-post-ready', recordStoryView);
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', recordStoryView);
-} else {
-  recordStoryView();
-}
-
 // Some Naver thumbnail proxy URLs expire while their original HTTPS image remains available.
 function restoreReviewThumbnails(scope = document) {
   for (const image of scope.querySelectorAll(".home-review-card img, .review-card-media img, .review-images img")) {
