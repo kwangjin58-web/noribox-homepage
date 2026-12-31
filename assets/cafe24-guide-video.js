@@ -5,10 +5,15 @@
   if (!guidePage || !['noribox.kr', 'www.noribox.kr'].includes(location.hostname)) return;
 
   function renderPlayers() {
-    // The guest-post delete help has width:100% and 22px of padding in the
-    // Cafe24 guide detail skin. Keep the message visible within its parent.
+    // Published guide posts are maintained through Cafe24 administration.
+    // Hide only the stray guest-post password field and its deletion prompt.
     for (const help of document.querySelectorAll('#BoardDelForm .ec-base-table.typeWrite .ec-base-help.txtInfo')) {
-      help.style.boxSizing = 'border-box';
+      const passwordRow = help.parentElement;
+      if (passwordRow?.querySelector('input#password[type="password"]')) {
+        passwordRow.style.display = 'none';
+      } else {
+        help.style.boxSizing = 'border-box';
+      }
     }
     for (const link of document.querySelectorAll('article a[data-noribox-video]')) {
       const article = link.closest('article');
