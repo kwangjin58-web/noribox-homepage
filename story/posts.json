@@ -15,9 +15,9 @@
     "images": [
       {
         "beforeHeading": "수납장 문이 움직이는 범위를 표시하세요",
-        "src": "../assets/images/home-arcade-cabinet-door-play.png",
-        "alt": "거실에서 블랙 노리박스 강화유리형 오락기의 조이스틱과 버튼을 조작하는 성인과 옆 수납장",
-        "caption": "수납장이 있는 공간에 노리박스 HX 32인치 강화유리형 블랙을 배치한 연출 이미지입니다."
+        "src": "../assets/images/home-arcade-cabinet-door-seated.png",
+        "alt": "의자에 앉아 블랙 노리박스 강화유리형 오락기의 레버와 버튼을 조작하는 성인과 옆 수납장",
+        "caption": "수납장이 있는 공간에서 노리박스 HX 32인치 강화유리형 블랙을 의자에 앉아 즐기는 AI 생성 이미지입니다."
       },
       {
         "beforeHeading": "오락기와 조작자의 자리를 함께 확인하세요",
